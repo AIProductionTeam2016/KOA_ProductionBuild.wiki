@@ -2,21 +2,23 @@
 For this project, we will be using git for source / version control.
 ***
 
-### NEVER ACCESS OR WORK ON DEVELOP / MASTER
+# NEVER ACCESS OR WORK ON DEVELOP / MASTER
 
-## FOR A NEW BRANCH:
+### FOR A NEW BRANCH:
 SPEAK WITH MOSES
 ***
 
-# To access your branch (* = your branch name):
+### To access your branch (* = your branch name):
 git checkout feature-*
 
-# To add your changes; MAKES SURE YOU ARE ON YOUR BRANCH
+### To add your changes; MAKES SURE YOU ARE ON YOUR BRANCH
 git add <filename>
 
-# To commit (document) your changes for the recently added files
+### To commit (document) your changes for the recently added files
+git commit -m "Write a description of the changes that you just added."
 
-
-# To push your changes to git
-checkout your branch; then:
+### To push your changes to git
+checkout your branch; 
+# YOU MUST NOT BE ON DEVELOP / MASTER
+then:
 git push origin feature-*
