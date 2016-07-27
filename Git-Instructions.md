@@ -13,7 +13,9 @@ git checkout _feature-*_
 
 ### At the start of each work day, pull the current version of develop to your branch
 git checkout _feature-*_
+
 git pull origin develop     (Update your local branch with current develop build)
+
 git push origin _feature-*_ (Update your remote branch with current develop build)
 
 ### To add your changes; MAKES SURE YOU ARE ON YOUR BRANCH
