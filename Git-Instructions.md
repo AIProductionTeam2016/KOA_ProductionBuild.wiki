@@ -17,8 +17,7 @@ git add _filename_
 ### To commit (document) your changes for the recently added files
 git commit -m "Write a description of the changes that you just added."
 
-### To push your changes to git
+### To push your changes to git; You must have checked out your branch 1st
 # YOU MUST NOT BE ON DEVELOP / MASTER
-checkout your branch; then:
 
 git push origin _feature-*_
