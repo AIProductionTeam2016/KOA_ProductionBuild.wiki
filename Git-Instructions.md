@@ -9,7 +9,7 @@ SPEAK WITH MOSES
 ***
 
 ### To access your branch (* = your branch name):
-git checkout feature-*
+git checkout _feature-*_
 
 ### To add your changes; MAKES SURE YOU ARE ON YOUR BRANCH
 git add _filename_
@@ -21,4 +21,4 @@ git commit -m "Write a description of the changes that you just added."
 checkout your branch; 
 # YOU MUST NOT BE ON DEVELOP / MASTER
 then:
-git push origin feature-*
+git push origin _feature-*_
