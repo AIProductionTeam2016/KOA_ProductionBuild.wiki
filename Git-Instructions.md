@@ -18,7 +18,6 @@ git add _filename_
 git commit -m "Write a description of the changes that you just added."
 
 ### To push your changes to git
-checkout your branch; 
 # YOU MUST NOT BE ON DEVELOP / MASTER
-then:
+checkout your branch; then:
 git push origin _feature-*_
