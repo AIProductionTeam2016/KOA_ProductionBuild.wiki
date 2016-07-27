@@ -2,7 +2,7 @@
 For this project, we will be using git for source / version control.
 ***
 
-# NEVER ACCESS OR WORK ON DEVELOP / MASTER
+# NEVER ACCESS, WORK ON, or PUSH TO DEVELOP / MASTER
 
 ### FOR A NEW BRANCH:
 SPEAK WITH MOSES
