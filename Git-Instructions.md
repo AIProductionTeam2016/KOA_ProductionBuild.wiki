@@ -12,7 +12,7 @@ SPEAK WITH MOSES
 git checkout feature-*
 
 ### To add your changes; MAKES SURE YOU ARE ON YOUR BRANCH
-git add *.*
+git add file.name
 
 ### To commit (document) your changes for the recently added files
 git commit -m "Write a description of the changes that you just added."
