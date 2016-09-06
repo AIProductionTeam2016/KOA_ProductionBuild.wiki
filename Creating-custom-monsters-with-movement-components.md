@@ -29,6 +29,11 @@ private:
 ```
 cpp file:
 ```cpp
+// Fill out your copyright notice in the Description page of Project Settings.
+
+#include "KOA_PROTO.h"
+#include "KOA_TEST_SubMonster.h"
+
 AKOA_TEST_SubMonster::AKOA_TEST_SubMonster(const FObjectInitializer& ObjectInitializer)
 	: Super(ObjectInitializer)
 {
