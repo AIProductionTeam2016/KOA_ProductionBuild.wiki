@@ -31,6 +31,8 @@ for the first time. Just open the .uproject and UE4 will tell you it needs to
 rebuild the dll files. That's fine. Once the project fully opens you're good to
 start working.
 
+------
+
 ###Working with Git:
 The best thing to do when working with Git is to **add** and **commit** your 
 work whenever you complete a semi-minor task. A good way to keep track of this is
@@ -67,6 +69,8 @@ At the end of the work day or whenever you're ready to **push** your changes to 
 
 	git push origin yourBranchName
 	Example: git push origin feature-exampleBranch
+
+------
 
 ###Problems:
 Git has decent documentation and a large community. A lot of snags you run into have probably 
