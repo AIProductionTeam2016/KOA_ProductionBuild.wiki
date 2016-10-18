@@ -12,7 +12,8 @@ I like to start with a clean project, UE4 can act up otherwise. So:
 The default branch is develop, which we never want to work directly on.
 Next we want to **checkout** the branch we're currently working on.
 
-	git checkout \_yourBranchName\_
+	git checkout yourBranchName
+        Example: git checkout feature-exampleBranch
 
 If you forget what the exact name of your branch is, you can view
 all current branches by the following:
@@ -46,7 +47,7 @@ Then there are two ways to **add** files for your commit:
 
 	To add INDIVIDUAL files.
 
-		git add _filepath_
+		git add filepath
 		Example: git add Content/Game/Assets/ExampleAsset/TEXT_ExampleTexture.uasset
 
 Sometimes git will track changes to certain files, namely level files, if you just open and close them.
