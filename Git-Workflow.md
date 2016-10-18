@@ -10,7 +10,7 @@ I like to start with a clean project, UE4 can act up otherwise. So:
 	git clone https://github.com/AIProductionTeam2016/KOA_ProductionBuild.wiki.git
 
 The default branch is develop, which we never want to work directly on.
-Next we want to **checkout** the branch we're currently working on.
+Next we **checkout** the branch we want to work on.
 
 	git checkout yourBranchName
 	Example: git checkout feature-exampleBranch
