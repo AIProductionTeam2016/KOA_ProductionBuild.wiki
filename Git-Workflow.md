@@ -15,6 +15,7 @@ Next we want to **checkout** the branch we're currently working on.
 	git checkout yourBranchName
 	Example: git checkout feature-exampleBranch
 
+---
 If you forget what the exact name of your branch is, you can view
 all current branches by the following:
 
@@ -25,7 +26,7 @@ pushed to develop since we last worked on our branch.
 
 	git pull origin develop
 
-All that's left to do before you can get started working is to build the project
+All that's left to do before you can get started working is to **build** the project
 for the first time. Just open the .uproject and UE4 will tell you it needs to
 rebuild the dll files. That's fine. Once the project fully opens you're good to
 start working.
@@ -60,7 +61,7 @@ sure you haven't made any changes to said file, you can **remove** it BEFORE you
 
 After everything is added, we now want to **commit** our changes.
 
-	git commit -m "_Description of the changes you made_"
+	git commit -m "Description of the changes you made"
 
 At the end of the work day or whenever you're ready to **push** your changes to github.
 
