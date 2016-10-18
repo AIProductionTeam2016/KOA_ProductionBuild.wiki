@@ -2,7 +2,8 @@
 I like to start with a clean project, UE4 can act up otherwise. So:
 
 **Open** git bash in the directory you want to clone the project into.
-	You can right-click in said directory and chose "Git Bash Here"
+	
+        Right-click in directory and choose "Git Bash Here"
 
 **Clone** the project to your directory.
 
