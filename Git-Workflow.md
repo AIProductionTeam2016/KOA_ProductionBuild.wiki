@@ -41,11 +41,12 @@ First we need to check all of the files we've created/changed.
 	git status
 
 Then there are two ways to **add** files for your commit:
-	To add EVERYTHING that was listed in "git status."
+
+To add EVERYTHING that was listed in "git status."
 
 		git add -A
 
-	To add INDIVIDUAL files.
+To add INDIVIDUAL files.
 
 		git add filepath
 		Example: git add Content/Game/Assets/ExampleAsset/TEXT_ExampleTexture.uasset
