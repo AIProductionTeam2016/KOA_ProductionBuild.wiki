@@ -30,7 +30,7 @@ All that's left to do before you can get started working is to **build** the pro
 for the first time. Just open the .uproject and UE4 will tell you it needs to
 rebuild the dll files. That's fine. Once the project fully opens you're good to
 start working.
----
+
 ###Working with Git:
 The best thing to do when working with Git is to **add** and **commit** your 
 work whenever you complete a semi-minor task. A good way to keep track of this is
