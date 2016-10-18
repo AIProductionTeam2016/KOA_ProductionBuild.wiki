@@ -3,7 +3,7 @@ I like to start with a clean project, UE4 can act up otherwise. So:
 
 **Open** git bash in the directory you want to clone the project into.
 	
-        Right-click in directory and choose "Git Bash Here"
+	Right-click in directory and choose "Git Bash Here"
 
 **Clone** the project to your directory.
 
@@ -13,7 +13,7 @@ The default branch is develop, which we never want to work directly on.
 Next we want to **checkout** the branch we're currently working on.
 
 	git checkout yourBranchName
-        Example: git checkout feature-exampleBranch
+	Example: git checkout feature-exampleBranch
 
 If you forget what the exact name of your branch is, you can view
 all current branches by the following:
@@ -65,7 +65,7 @@ After everything is added, we now want to **commit** our changes.
 At the end of the work day or whenever you're ready to **push** your changes to github.
 
 	git push origin yourBranchName
-        Example: git push origin feature-exampleBranch
+	Example: git push origin feature-exampleBranch
 
 ###Problems:
 Git has decent documentation and a large community. A lot of snags you run into have probably 
