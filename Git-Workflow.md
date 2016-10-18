@@ -44,18 +44,18 @@ Then there are two ways to **add** files for your commit:
 
 To add EVERYTHING that was listed in "git status."
 
-		git add -A
+	git add -A
 
 To add INDIVIDUAL files.
 
-		git add filepath
-		Example: git add Content/Game/Assets/ExampleAsset/TEXT_ExampleTexture.uasset
+	git add filepath
+	Example: git add Content/Game/Assets/ExampleAsset/TEXT_ExampleTexture.uasset
 
 Sometimes git will track changes to certain files, namely level files, if you just open and close them.
 Even without making any direct changes. So if you notice a file listed by "git status", and you're 
 sure you haven't made any changes to said file, you can **remove** it BEFORE you add. 
 
-	git checkout -- _filepath_
+	git checkout -- filepath
 	Example: git checkout -- Content/Game/Assets/ExampleAsset/TEXT_ExampleTexture.uasset
 
 After everything is added, we now want to **commit** our changes.
@@ -64,7 +64,8 @@ After everything is added, we now want to **commit** our changes.
 
 At the end of the work day or whenever you're ready to **push** your changes to github.
 
-	git push origin _yourBranchName_
+	git push origin yourBranchName
+        Example: git push origin feature-exampleBranch
 
 ###Problems:
 Git has decent documentation and a large community. A lot of snags you run into have probably 
