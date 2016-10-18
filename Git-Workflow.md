@@ -19,7 +19,7 @@ Next we want to **checkout** the branch we're currently working on.
 >If you forget what the exact name of your branch is, you can view
 >all current branches by the following:
 
-	git branch -a
+>	git branch -a
 
 Next, we'll want to **pull** all the important changes (if any) that have been
 pushed to develop since we last worked on our branch.
